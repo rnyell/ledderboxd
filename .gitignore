@@ -1,0 +1,36 @@
+# dependencies (bun install)
+node_modules
+
+# output
+build
+dist
+out
+*.tgz
+
+# code coverage
+coverage
+*.lcov
+
+# logs
+logs
+_.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# dotenv environment variable files
+.env
+.env.local
+.env.development.local
+.env.production.local
+.env.test.local
+
+# caches
+.eslintcache
+.cache
+*.tsbuildinfo
+
+# Finder (MacOS) folder config
+.DS_Store
+
+# Misc
+todo.md
+.vercel

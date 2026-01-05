@@ -1,0 +1,21 @@
+@utility flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@utility scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+@utility animation-delay-75 {
+  animation-delay: 75ms;
+}
+
+@utility animation-delay-125 {
+  animation-delay: 125ms;
+}
+
+@utility animation-delay-200 {
+  animation-delay: 200ms;
+}

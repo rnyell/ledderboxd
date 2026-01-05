@@ -1,0 +1,34 @@
+{
+  "name": "wordboxd",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot ./src/server.ts",
+    "build": "bun build ./src/index.html --outdir=dist --sourcemap --target=browser --minify --define:process.env.NODE_ENV='\"production\"' --env='BUN_PUBLIC_*'",
+    "start": "NODE_ENV=production bun src/server.ts",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.7.6",
+    "@tanstack/react-query": "^5.90.16",
+    "bun-plugin-tailwind": "^0.1.2",
+    "class-variance-authority": "^0.7.1",
+    "hono": "^4.11.3",
+    "jose": "^6.1.3",
+    "lucide-react": "^0.562.0",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "6.30.2",
+    "server-only": "^0.0.1",
+    "tailwind-merge": "^3.4.0",
+    "tailwindcss": "^4.1.18",
+    "zod": "^4.3.4"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "vercel": "^50.1.3"
+  }
+}
